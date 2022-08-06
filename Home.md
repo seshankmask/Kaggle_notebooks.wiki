@@ -1,0 +1,2 @@
+Welcome to the Kaggle_notebooks wiki!
+I am going to provide the latest Kaggle datasets and solutions to it in my own unique style. Feel free to contact and provide your comments @ seshankmask@gmail.com
